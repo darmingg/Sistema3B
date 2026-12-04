@@ -14,7 +14,7 @@
 
 ## Integrantes
 
-| Integrante | Rol |
+| Integrante | |
 |---|---|
 | Carlos Sánchez Rodríguez |
 | Darío Marcelo González |
